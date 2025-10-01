@@ -1,0 +1,40 @@
+/* 2. Modern Monochrome with Nude Accent
+
+Primary: Pure White (#FFFFFF)
+
+Secondary: Charcoal Black (#1C1C1C)
+
+Accent: Nude Beige (#D9C7B8)
+
+Highlight: Cool Gray (#A3A3A3)
+✨ Minimalist, classy, perfect for high-fashion or lifestyle brands. */
+
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-family: "Montserrat", sans-serif;;
+  
+    -webkit-touch-callout: none; 
+    -webkit-user-select: none;   
+    -moz-user-select: none;      
+    -ms-user-select: none;       
+    user-select: none; 
+}
+
+body img {
+  -webkit-user-drag: none; /* Safari/Chrome */
+  user-drag: none;          /* Standard */
+  pointer-events: none;     /* Optional: prevents any interaction */
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace; 
+}
+
+

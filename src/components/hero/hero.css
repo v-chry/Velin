@@ -1,0 +1,156 @@
+.hero {
+    display: flex;
+    text-align: center;
+    position: relative;
+    -webkit-touch-callout: none; 
+    -webkit-user-select: none;   
+    -moz-user-select: none;      
+    -ms-user-select: none;       
+    user-select: none;           
+}
+
+.hero img {
+    height: 50vw;
+}
+
+.hero-left {
+    background-color: #f6eeec;
+    width: 50%;
+}
+
+.hero-right {
+    background-color: #cdcfdb;
+    width: 50%;
+}
+
+.hero-title, .hero-button {
+    position: absolute;
+}
+
+.hero-title {
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.hero-title h1 {
+    font-size: 10vw;
+    color: white;
+    text-wrap: nowrap;
+    text-shadow: 0px 0px 10px rgba(45, 45, 45, 0.3);
+}
+
+.hero-button {
+    bottom: 10%;
+    left: 50%;
+    transform: translate(-50%, 10%);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.hero-button button {
+    height: 50px;
+    width: 180px;
+    font-family: "Montserrat", sans-serif;
+    background-color: white;
+    font-size: medium;
+    font-weight: 700;
+    border: none;
+    border-radius: 0;
+    flex: 1 1 auto;
+    text-shadow: 0px 0px 10px rgba(45, 45, 45, 0.3);
+    cursor: pointer;
+    transition: all 0.4s ease;
+}
+
+.hero-button button:hover {
+    background-color: black;
+    color: white;
+}
+
+@media (max-width: 480px) {
+
+    .hero {
+        display: block;
+    }
+
+    .hero img {
+        height: 90vw;
+    }
+
+    .hero-left {
+        z-index: -2;
+        position: relative;
+        background-color: #f6eeec;
+        width: 100%;
+        height: 260px;
+        /* height: ; */
+    }
+
+    .hero-right {
+        z-index: -1;
+        position: relative;
+        background-color: #cdcfdb;
+        width: 100%;
+        height: 260px;
+    }
+
+    .hero-title, .hero-button {
+        position: absolute;
+    }
+
+    .hero-title {
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    .hero-title h1 {
+        font-size: 15vw;
+        color: white;
+        text-wrap: nowrap;
+        text-shadow: 0px 0px 10px rgba(45, 45, 45, 0.3);
+    }
+
+    .hero-button {
+        bottom: 10%;
+        left: 50%;
+        transform: translate(-50%, 10%);
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .hero-button button {
+        height: 50px;
+        width: 100px !important;
+        font-family: "Montserrat", sans-serif;
+        background-color: white;
+        font-size: medium;
+        font-weight: 700;
+        border: none;
+        border-radius: 0;
+        flex: 1 1 auto;
+        text-shadow: 0px 0px 10px rgba(45, 45, 45, 0.3);
+        cursor: pointer;
+        transition: all 0.4s ease;
+    }
+
+    .hero-button button:hover {
+        background-color: black;
+        color: white;
+    }
+
+    /* .hero {
+        display: block;
+    }
+
+    .hero-left, .hero-right {
+        height: 10vh;
+        width: 100%;
+    }
+
+    .hero img {
+    } */
+}

@@ -1,0 +1,127 @@
+.limited {
+    display: flex;
+    justify-content: space-around;  
+    background-color: #f2f0eb;
+    /* background: linear-gradient(to right, #fdfcf9, #f6f2eb); */
+    margin:  5vw 9vw;
+    border-radius: 25px;
+    /* padding: 0 !important; */
+}
+
+.left-side {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* align-items: center; */
+    /* text-align: center;  */
+}
+
+.right-side img{
+    height: 35vw;
+    /* margin: 0; */
+}
+
+.left-side h2 {
+    /* Use a clean, elegant sans-serif */
+    font-family: 'Montserrat', sans-serif; 
+    font-size: 1.5vw;
+    font-weight: 400;
+    margin: 0;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: #555;
+}
+
+.left-side h1 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 5vw;
+    font-weight: 600;
+    margin: 0;
+    line-height: 1.1;
+    color: #333;
+}
+
+.left-side button {
+    width: fit-content;
+    padding: 0.9rem 2.5rem;
+    margin-top: 1rem;
+    background: #b38b59;
+    border: 2px solid #b38b59;
+    color: #fffaf2;
+    font-family: 'Lato', sans-serif;
+    font-size: 1rem;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+}
+
+.left-side button:hover {
+    background: transparent;
+    border: 2px solid #b38b59;
+    color: #b38b59;
+    box-shadow: 0 6px 20px rgba(179, 139, 89, 0.3);
+}
+
+
+@media (max-width: 480px) {
+    
+    .limited {
+        display: block;
+        text-align: center;
+        position: relative;
+        margin: 5vw 7vw;
+    }
+
+    .left-side {
+        padding: 60px 0 30px;
+        gap: 5px;
+    }
+
+    .left-side h2 {
+        font-size: 4vw;
+    }
+
+    .left-side h1 {
+        font-size: 10.5vw;
+    }
+
+    .left-side button {
+        z-index: 10;
+        position: absolute;
+        left: 50%;
+        bottom: 10%;
+        transform: translate(-50%,0);
+        white-space: nowrap;
+        overflow: hidden; 
+        text-overflow: ellipsis;
+    }
+
+    .left-side button:hover {
+        background: #b38b59;
+        border: 2px solid #b38b59;
+        color: #fffaf2;
+    }
+
+    .left-side button:active {
+        background: #c19765;
+        border: 2px solid #a27a48;
+        color: #fffaf2;
+    }
+
+    .right-side {
+        position: relative;
+    }
+
+    .right-side img {
+        position: relative;
+        bottom: -4px;  
+        /* left: 50%;
+        transform: translateX(-50%); */
+        height: 130vw;
+        margin: 0;
+    }
+
+}

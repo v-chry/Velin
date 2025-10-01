@@ -1,0 +1,60 @@
+.item {
+    width: 20vw;
+    cursor: pointer;
+}
+
+.item p {
+    margin: 6px 0px;
+    font-family: "Montserrat", sans-serif;
+}
+
+.item img {
+    width: 20vw;
+    /* height: 450px; */
+}
+
+.item-prices {
+    display: flex;
+    gap: 20px;
+}
+
+.item-price-new {
+    color: black;
+    font-size: 1.3em;
+    font-weight: 600;
+}
+
+.item-price-old {
+    color: black;
+    font-size: 1em;
+    font-weight: 500;
+    text-decoration: line-through;
+}
+
+.item:hover {
+    transform: scale(1.01);
+    transition: 0.6s;
+}
+
+@media (max-width: 480px) {
+
+    .item {
+        width: 48vw;
+    }
+
+    .item img {
+        width: 48vw;
+    }
+
+    .item p{
+        font-size: medium;
+    }
+
+    .item-price-new {
+        font-size: 1.1em;
+    }
+
+    .item-price-old {
+        font-size: 0.9em;
+    }
+}

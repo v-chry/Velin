@@ -1,0 +1,52 @@
+.USP {
+    display: flex;
+    padding-top: 30px;
+    justify-content: space-between;
+    background-color: white;
+}
+
+.box {
+    width: 20vw;
+    height: 14vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center; 
+    padding: 1vw;
+    font-size: 1.8vw;
+    font-weight: 700;
+}
+
+.box-1 {
+    background-color: #ccff00;
+}
+
+.box-2 {
+    background-color: #9cf0e0;
+}
+
+.box-3 {
+    background-color: #f799bb;
+}
+
+.box-4 {
+    background-color: #27e166;
+}
+
+@media (max-width: 480px) {
+    .USP {
+        flex-wrap: wrap;
+        padding-top: 20px;
+        /* gap: 30px; */
+    }
+
+    .box {
+        width: 46vw;
+        height: 28vw;
+        margin: 3.5vw 0;
+        font-size: 4vw;
+        font-weight: 700;
+    }
+
+
+}
